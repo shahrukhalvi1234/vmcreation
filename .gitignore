@@ -1,0 +1,8 @@
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfvars
+Untitled-1.txt
+terraform.tfstate.backup
+.terraform/providers/registry.terraform.io/hashicorp/azurerm/4.43.0/windows_amd64/LICENSE.txt
+.terraform/providers/registry.terraform.io/hashicorp/azurerm/4.43.0/windows_amd64/terraform-provider-azurerm_v4.43.0_x5.exe
+gitignore
