@@ -4,7 +4,7 @@ module "os" {
 }
 
 data "azurerm_resource_group" "vm" {
-  count = var.location == null ? 1 : 0
+  count = var.location == null ? 1 : 1
 
   name = var.resource_group_name
 }
